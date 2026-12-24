@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cf_background">#171914</color>
+    <color name="cf_surface">#23271F</color>
+    <color name="cf_yellow">#413A27</color>
+    <color name="cf_yellow_dark">#5A4E32</color>
+    <color name="cf_olive">#A9B995</color>
+    <color name="cf_brown">#D1BC93</color>
+    <color name="cf_text">#F0EDE4</color>
+    <color name="cf_muted">#B9B2A4</color>
+    <color name="cf_border">#414538</color>
+    <color name="cf_progress_bg">#3C4237</color>
+    <color name="cf_action_background">#292D25</color>
+    <color name="cf_action_selected">#3A4435</color>
+    <color name="cf_action_selected_border">#56664A</color>
+</resources>

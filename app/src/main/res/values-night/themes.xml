@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.FinalProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cf_brown</item>
+        <item name="colorOnPrimary">@color/cf_background</item>
+        <item name="colorSecondary">@color/cf_olive</item>
+        <item name="colorOnSecondary">@color/cf_background</item>
+        <item name="android:colorAccent">@color/cf_olive</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/cf_background</item>
+        <item name="android:navigationBarColor">@color/cf_background</item>
+        <item name="android:windowBackground">@color/cf_background</item>
+    </style>
+    <style name="Theme.FinalProject" parent="Base.Theme.FinalProject" />
+</resources>
