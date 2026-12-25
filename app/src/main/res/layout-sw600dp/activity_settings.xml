@@ -77,6 +77,16 @@
                     android:textColor="@color/cf_surface"
                     android:textSize="14sp"
                     android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/btnTestNotification"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_action"
+                    android:gravity="center"
+                    android:text="Проверить уведомление"
+                    android:textColor="@color/cf_text"
+                    android:textSize="14sp"/>
 
                 <TextView
                     android:layout_width="match_parent"
